@@ -1,6 +1,6 @@
 Welcome to the wordpress-plugin wiki!
 
-Dev website for testings:
+**Dev website for testings:**
 
 dev.peerboard.club
 
